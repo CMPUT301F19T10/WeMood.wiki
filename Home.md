@@ -123,5 +123,3 @@ Rationale:
 Estimated Size in Story Points:
 Risk Level:
 Reference No.: 631
-
-
