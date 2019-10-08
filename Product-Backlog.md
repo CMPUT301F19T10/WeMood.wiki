@@ -2,6 +2,13 @@
 
 **1.US 01.01.01**
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
+***
+**Rationale - xxxxx**  
+
+**Estimated Size - xxx**  
+
+**Risk Level - Low**
+***
 
 **2.US 01.02.01**
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
@@ -24,7 +31,7 @@ As a participant, I want to express the reason why for a mood event using a brie
 As a participant, I want to express the reason why for a mood event using a photograph.
 
 **8.US 02.03.01**
-As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+As a participant, I want to specify the social situation for a mood event to be one of alone, with one other person, with two to several people, or with a crowd.
 
 # Profile
 
