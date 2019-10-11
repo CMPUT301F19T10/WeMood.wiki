@@ -2,7 +2,7 @@
 
 ***
 * Mood - 
-* xxx
+* Friends - 
 * xxx
 * xxx
 * xxx
