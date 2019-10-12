@@ -1,10 +1,11 @@
 # Glossary
 
 ***
+* User - 
 * Mood - 
 * Friends - 
-* xxx
-* xxx
+* MoodBoard(HomePage) -
+* Status -
 * xxx
 
 # License
