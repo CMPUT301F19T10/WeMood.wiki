@@ -1,12 +1,12 @@
 # Glossary
 
 ***
-* User - 
-* Mood - 
-* Friends - 
-* MoodBoard(HomePage) -
-* Status -
-* xxx
+* User - anyone who uses the application such as yourself, your friends, etc.
+* Mood - a mood that describes users' mood state including the current date, time, optional reason, optional social situation, etc.
+* Friends - all the users who you are following or followed by. They will be showed in a list.
+* MoodBoard (HomePage) - all the mood events including your mood and your friends' mood events are posted here.
+* Profile - all users' own information will be stored here such as name, gender, etc.
+* Map - a map of the mood events showing emotional states either from your friends or from yourself.
 
 # License
 
