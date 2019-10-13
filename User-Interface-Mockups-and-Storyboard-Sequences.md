@@ -1,1 +1,1 @@
-User Interface Mockups and Storyboard Sequences go here
+User Interface Mockups and Storyboard Sequences go here.
