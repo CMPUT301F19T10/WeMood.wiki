@@ -10,7 +10,7 @@
 * Profile - all users' own information will be stored here such as name, gender, etc.
 * Map - a map of the mood events showing emotional states either from your friends or from yourself.
 * Pose - a button located at the bottom of the screen. Users can pose their moods via this button.
-* Login - an interface where users can log in their account or redirect to the sign up page. 
+* Login - an interface where users can log in their account or redirect to the sign up page.
 * Sign Up - an interface where users can sign up an account for the application by entering several required information.
 * Username - a keyword hint which prompts the users to enter the name of their account.
 * Password - a keyword hint which prompts the users to enter the password of their account.
