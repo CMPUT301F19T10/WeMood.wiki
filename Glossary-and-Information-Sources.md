@@ -11,7 +11,7 @@
 * Map - a map of the mood events showing emotional states either from your friends or from yourself.
 * Pose - a button located at the bottom of the screen. Users can pose their moods via this button.
 * Login - an interface where users can log in their account or redirect to the sign up page. 
-* Sign Up - an interface where users can sign up an account for the application by entering several required infromation.
+* Sign Up - an interface where users can sign up an account for the application by entering several required information.
 
 # Information Sources
 
