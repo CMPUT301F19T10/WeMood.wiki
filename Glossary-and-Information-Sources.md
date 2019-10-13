@@ -11,7 +11,7 @@
 # Information Sources
 
 ***
-License:
+Open Source License:
 * Copyright [yyyy] [name of copyright owner]
 
    Licensed under the Apache License, Version 2.0 (the "License");
