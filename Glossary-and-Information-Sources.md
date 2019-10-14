@@ -19,7 +19,7 @@
 * Email - a keyword hint which prompts the users to enter their email address.
 * Phone - a keyword hint which prompts the users to enter their phone number.
 
-# Information Sources
+# License:
 
 ***
 Open Source License:
