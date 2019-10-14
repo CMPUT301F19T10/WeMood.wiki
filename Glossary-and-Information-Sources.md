@@ -42,4 +42,8 @@ Open Source License:
 
 ***
 
-* Instagram https://www.instagram.com/
+* Instagram https://www.instagram.com/  
+
+* Daylio https://daylio.webflow.io/  
+
+* Moodnotes https://moodnotes.thriveport.com/
