@@ -38,5 +38,8 @@ Open Source License:
    limitations under the License.
 
 ***
-Informational References:
-* Instagram
+# Informational References:
+
+***
+
+* Instagram https://www.instagram.com/
