@@ -10,9 +10,12 @@
 * Profile - all users' own information will be stored here such as name, gender, etc.
 * Map - a map of the mood events showing emotional states either from your friends or from yourself.
 * Post - a button located at the bottom of the screen. Users can post their moods via this button on the MoodBoard.
-* Login - an interface where users can log in their account or redirect to the sign-up page.
-* Sign Up - an interface where users can sign up an account for the application by entering several required information.
-* Username - a keyword hint which prompts the users to enter the name of their account.
+* Login - an interface where users can sign in their account or redirect to the sign-up page.
+* Sign Up (on Login page) - a button which redirects the users to Sign UP interface.
+* Sign in (on Login page) - a button which signs the users in their account. 
+* Sign UP - an interface where users can sign up an account for the application by entering several required information.
+* Sign up (on Sign UP page) - a button which signs the users up for the application.
+* Username - a keyword hint which prompts the users to enter the name of their account. This username is required to be unique.
 * Password - a keyword hint which prompts the users to enter the password of their account.
 * First Name - a keyword hint which prompts the users to enter their first name.
 * Last Name - a keyword hint which prompts the users to enter their last name.
