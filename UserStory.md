@@ -72,6 +72,17 @@ As a participant, I want to grant another participant permission to follow my mo
 
 As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first), so that I know what are the other participant feel like and what are their most recent mood.
 
+//这个是我自己写的  -----Willy（完善后没问题就把这行comment删了）  
+
+**US 05.04.01**
+
+As a participant, I want to search for other participants by typing their names so that I can find participants I am interested in.
+
+//这个也是我自己写的  -----Willy（完善后没问题就把这行comment删了）  
+
+**US 05.05.01**
+
+As a participant, I want to cancel another participant's permission so that I can protect my mood events from being viewed by him/her.
 
 ****Geolocation and Maps****
 
