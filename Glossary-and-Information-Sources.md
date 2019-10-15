@@ -3,11 +3,10 @@
 ***
 * User - anyone who uses the application such as yourself, your friends and others.
 * Mood - a mood that describes users' mood state including the current date, time, optional reason, optional social situation, etc.
-* Happy - a type of moods indicating someone is happy.
-* Sad - a type of moods indicating someone is sad.
+* Mood type - an option that shows your mood such as Happy, Sad, Tired, Angry, Lonely, etc.
 * Friends - all the users who you are following or followed by. They will be showed in a list.
 * MoodBoard (HomePage) - all the mood events including your mood and your friends' mood events are posted here.
-* Profile - all users' own information will be stored here such as name, gender, etc.
+* Profile - all users' own information will be stored here such as name(unique), gender, etc.
 * Map - a map of the mood events showing emotional states either from your friends or from yourself.
 * Post - a button located at the bottom of the screen. Users can post their moods via this button on the MoodBoard.
 * Login - an interface where users can sign in their account or redirect to the sign-up page.
@@ -25,8 +24,17 @@
 * Unfollow - delete a friend from your friends-list.
 * My Moods history - view all moods posted by yourself.
 * His/Her Moods history - view all moods posted by one of the friends you selected.
-* Send request - completing this request could follow a user successfully. Otherwise, you are failed to follow someone.
-
+* Request - if others want to follow someone, they need permission.
+* Accept request - this could follow a user successfully. Otherwise, you are failed to follow someone.
+* Decline request - this could not allow the user sending a request to you to follow you.
+* Message - notifications like getting a request from someone or the result of your request. 
+* Lock - moods could not be seen if you are not following that user.
+* Search friends - type user's id to search friends.
+* Explanation - add your reason why you have such kind of mood to your Mood.
+* Social situation - an option that users can choose one of alone, with one other person, with two to several people, or with a crowd.
+* Edit Mood - edit details of your currently selected Mood.
+* Delete Mood - delete one currently selected Mood.
+* Cancel Mood - do nothing if you view details of Mood.
 
 # License:
 
