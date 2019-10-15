@@ -7,13 +7,15 @@
 * Friends - all the users who you are following or followed by. They will be showed in a list.
 * MoodBoard (HomePage) - all the mood events including your mood and your friends' mood events are posted here.
 * Profile - all users' own information will be stored here such as name(unique), gender, etc.
-* Map - a map of the mood events showing emotional states either from your friends or from yourself.
+* Map Page - a map of the mood events showing emotional states from my mood history list that have locations will be shown on the map.
+* Friends' Map (on Map Page) - a button which redirects the users to a page where they can see the map of their friends.
+* Friends' Map - an interface which contains a map where users can see their friends' mood events with emotional states and the username together with location information recorded.
 * Post - a button located at the bottom of the screen. Users can post their moods via this button on the MoodBoard.
-* Login - an interface where users can sign in their account or redirect to the sign-up page.
-* Sign Up (on Login page) - a button which redirects the users to Sign UP interface.
-* Sign in (on Login page) - a button which signs the users in their account. 
-* Sign UP - an interface where users can sign up an account for the application by entering several required information.
-* Sign up (on Sign UP page) - a button which signs the users up for the application.
+* Login Page - an interface where users can sign in their account or redirect to the sign-up page.
+* Sign Up (on Login Page) - a button which redirects the users to Sign UP interface.
+* Sign in (on Login Page) - a button which signs the users in their account. 
+* Sign UP Page - an interface where users can sign up an account for the application by entering several required information.
+* Sign up (on Sign UP Page) - a button which signs the users up for the application.
 * Username - a keyword hint which prompts the users to enter the name of their account. This username is required to be unique.
 * Password - a keyword hint which prompts the users to enter the password of their account.
 * First Name - a keyword hint which prompts the users to enter their first name.
