@@ -32,7 +32,8 @@
 * Message - notifications like getting a request from someone or the result of your request. 
 * Lock - moods could not be seen if you are not following that user.
 * Search friends - type user's id to search friends.
-* Explanation - add your reason why you have such kind of mood to your Mood.
+* Text explanation - a titie with no more than 20 characters or 3 words.
+* Reason for the mood - add your reason why you have such kind of mood to your Mood.
 * Social situation - an option that users can choose one of alone, with one other person, with two to several people, or with a crowd.
 * Edit Mood - edit details of your currently selected Mood.
 * Delete Mood - delete one currently selected Mood.
