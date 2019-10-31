@@ -45,7 +45,15 @@ As a user, I want a profile with a unique username, so that I can view all the d
 
 **US 03.02.01**
 
-As a user, I want to sign up, login and logout, so that I can get a new account and start to use the app.
+As a user, I want to see the numbers of my moods, following, and followers, so that I can know the status of my account instantly.
+
+**US 03.03.01**
+
+As a user, I want an edit field on my profile page, so that I can change my personal information.
+
+**US 03.04.01**
+
+As a user, I want to logout from the profile page, so that I can switch to another account.
 
 
 ****Mood History****
@@ -72,12 +80,10 @@ As a participant, I want to grant another participant permission to follow my mo
 
 As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first), so that I know what are the other participant feel like and what are their most recent mood.
  
-//
 **US 05.04.01**
 
 As a participant, I want to search for other participants by typing their names so that I can find participants I am interested in.
-
-//  
+  
 **US 05.05.01**
 
 As a participant, I want to cancel another participant's permission so that I can protect my mood events from being viewed by him/her.
