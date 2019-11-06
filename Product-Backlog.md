@@ -49,7 +49,7 @@ As a user, I want to see the numbers of my moods, following, and followers, so t
 
 **US 03.03.01**
 
-As a user, I want an edit field on my profile page, so that I can change my personal information.
+As a user, I want to edit on my profile page, so that I can change my phone number.
 
 **US 03.04.01**
 
