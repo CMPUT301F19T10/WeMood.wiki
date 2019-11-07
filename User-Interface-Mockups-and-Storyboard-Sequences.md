@@ -1,11 +1,3 @@
-![0001](https://user-images.githubusercontent.com/46388586/66731509-fa715a00-ee14-11e9-88a9-9f9c7e25711e.jpg)
-![0002](https://user-images.githubusercontent.com/46388586/66731510-fa715a00-ee14-11e9-9f59-412440b232a3.jpg)
-![0003](https://user-images.githubusercontent.com/46388586/66731511-fa715a00-ee14-11e9-9a67-0b0b2a77fc9c.jpg)
-![0004](https://user-images.githubusercontent.com/46388586/66731512-fa715a00-ee14-11e9-8b26-1f365644697c.jpg)
-![0005](https://user-images.githubusercontent.com/46388586/66731513-fa715a00-ee14-11e9-919e-ba5d82473fbd.jpg)
-![0006](https://user-images.githubusercontent.com/46388586/66731514-fa715a00-ee14-11e9-8c31-8268270fddd8.jpg)
-![07](https://user-images.githubusercontent.com/46388586/66731313-027cca00-ee14-11e9-83f1-c117ccae75f4.jpg)
-
 ![Project3 UI-01](https://user-images.githubusercontent.com/46388586/68419114-788ffa80-014e-11ea-8ea0-31409cfc2156.png)
 ![Project3 UI-02](https://user-images.githubusercontent.com/46388586/68419275-c573d100-014e-11ea-9954-5c07b28ae2e2.png)
 ![Project3 UI-03](https://user-images.githubusercontent.com/46388586/68419276-c573d100-014e-11ea-86d0-9a7003dc8989.png)
@@ -13,7 +5,6 @@
 ![Project3 UI-05](https://user-images.githubusercontent.com/46388586/68419278-c60c6780-014e-11ea-96b2-ce4a7204c655.png)
 ![Project3 UI-06](https://user-images.githubusercontent.com/46388586/68419279-c60c6780-014e-11ea-8286-a1deb36245ff.png)
 ![Project3 UI-07](https://user-images.githubusercontent.com/46388586/68419280-c60c6780-014e-11ea-89c0-7dfe44d312cc.png)
-![Project3 UI-08](https://user-images.githubusercontent.com/46388586/68419281-c60c6780-014e-11ea-8ed3-c1da9ba1af26.png)
 ![Project3 UI-09](https://user-images.githubusercontent.com/46388586/68419282-c60c6780-014e-11ea-8527-9d144982f37d.png)
 ![Project3 UI-10](https://user-images.githubusercontent.com/46388586/68419284-c6a4fe00-014e-11ea-8fbb-332b354adf95.png)
 
