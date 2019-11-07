@@ -7,14 +7,6 @@
 ![07](https://user-images.githubusercontent.com/46388586/66731313-027cca00-ee14-11e9-83f1-c117ccae75f4.jpg)
 
 ![Project3 UI-01](https://user-images.githubusercontent.com/46388586/68419114-788ffa80-014e-11ea-8ea0-31409cfc2156.png)
-![Project3 UI-02](https://user-images.githubusercontent.com/46388586/68419115-788ffa80-014e-11ea-86c2-e7e21ac5157d.png)
-![Project3 UI-03](https://user-images.githubusercontent.com/46388586/68419116-788ffa80-014e-11ea-82f1-bc194c8570f9.png)
-![Project3 UI-04](https://user-images.githubusercontent.com/46388586/68419118-788ffa80-014e-11ea-9db4-0a423b250b81.png)
-![Project3 UI-05](https://user-images.githubusercontent.com/46388586/68419119-788ffa80-014e-11ea-93b4-c535b9f0d722.png)
-![Project3 UI-06](https://user-images.githubusercontent.com/46388586/68419120-788ffa80-014e-11ea-96e0-dbeea78be500.png)
-![Project3 UI-07](https://user-images.githubusercontent.com/46388586/68419121-79289100-014e-11ea-9903-69ebe7e85bb4.png)
-![Project3 UI-08](https://user-images.githubusercontent.com/46388586/68419122-79289100-014e-11ea-868c-08ffffb934a3.png)
-![Project3 UI-09](https://user-images.githubusercontent.com/46388586/68419124-79289100-014e-11ea-97fd-b0cd2983177b.png)
-![Project3 UI-10](https://user-images.githubusercontent.com/46388586/68419126-79289100-014e-11ea-954a-090945c14b40.png)
+
 
 ![UI](https://user-images.githubusercontent.com/46388586/66731565-3ad0d800-ee15-11e9-8b78-4b445f8448cc.png)
