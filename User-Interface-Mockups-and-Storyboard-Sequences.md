@@ -11,5 +11,3 @@ Please right click and "save the image as" to see the image clearly.
 ![Project3 UI-10](https://user-images.githubusercontent.com/46388586/68419284-c6a4fe00-014e-11ea-8fbb-332b354adf95.png)
 
 ![project3_overflow](https://user-images.githubusercontent.com/46388586/68458191-01db1780-01b7-11ea-9d6a-db485f533870.png)
-
-![UI](https://user-images.githubusercontent.com/46388586/66731565-3ad0d800-ee15-11e9-8b78-4b445f8448cc.png)
