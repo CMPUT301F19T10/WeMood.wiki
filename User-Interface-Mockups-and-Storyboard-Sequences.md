@@ -9,5 +9,3 @@ Please right click and "save the image as" to see the image clearly.
 ![Project3 UI-07](https://user-images.githubusercontent.com/46388586/68419280-c60c6780-014e-11ea-89c0-7dfe44d312cc.png)
 ![Project3 UI-09](https://user-images.githubusercontent.com/46388586/68419282-c60c6780-014e-11ea-8527-9d144982f37d.png)
 ![Project3 UI-10](https://user-images.githubusercontent.com/46388586/68419284-c6a4fe00-014e-11ea-8fbb-332b354adf95.png)
-
-![Board 1](https://user-images.githubusercontent.com/46388586/68458435-b117ee80-01b7-11ea-823f-1ab32e21a759.png)
