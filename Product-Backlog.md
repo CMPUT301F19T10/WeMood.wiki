@@ -21,6 +21,16 @@ As a participant, I want to edit the details of a given mood event of mine, so t
 
 As a participant, I want to delete a given mood event of mine so that I will not see what I dislike anymore.
 
+**US 01.06.01**
+
+As a participant, I want to attach an image to a mood event, so that my mood has an image.
+
+**US 01.07.01**
+
+As a participant, I want to accept a friend request the message will turn green and decline a friend request the message will turn grey so that I can distinguish these messages by a different colour.
+
+
+
 
 ****Other Mood Details****
 
