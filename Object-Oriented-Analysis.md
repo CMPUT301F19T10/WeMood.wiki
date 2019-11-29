@@ -1,1 +1,1 @@
-If you cannot see the diagram clearly, please right click and choose "save the image as".4/twEzH_jyMagpQc0BElwB_aWv9i0vAIJDvXyfMwtgwxpZsXt6N6eJLxc
+If you cannot see the diagram clearly, please right click and choose "save the image".
