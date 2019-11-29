@@ -1,4 +1,4 @@
-Please check Github Issues, we use it as our Product Backlog.
+Please check Github Issues, we use it as our Product Backlog, Sprint Planning and Reviews.
 
 
 ****Moods****
